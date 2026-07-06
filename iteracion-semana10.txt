@@ -1,0 +1,12 @@
+Las dos primeras tareas que realizaría son:
+
+1. Permitir que el ciudadano registre una incidencia.
+2. Enviar una alerta al coordinador mediante Telegram.
+
+Estas tareas son las más importantes porque permiten iniciar el proceso de reporte y mantener informado al equipo.
+
+Una tarea está terminada cuando:
+
+- Funciona correctamente.
+- Fue probada sin errores.
+- Quedó registrada en Git y documentada.
